@@ -180,7 +180,7 @@ body {
 
 .btn:active { transform: scale(0.97); }
 
-.btn-sm { padding: 0.5rem 1rem; font-size: 0.84rem; }
+.btn-sm { padding: 0.5rem 1rem; font-size: 0.84rem; white-space: nowrap; }
 .btn-lg { padding: 0.9rem 1.55rem; font-size: 0.96rem; }
 
 .btn-gold {
@@ -957,6 +957,8 @@ body {
 @media (max-width: 680px) {
   .nav-links, .live-pill { display: none; }
   .menu-btn { display: flex; }
+  .brand-text { font-size: 1rem; letter-spacing: 0.04em; }
+  .nav-actions .btn-sm { display: none; }
   .market-grid, .bento-grid { grid-template-columns: 1fr; }
   .bento-wide { grid-column: span 1; }
   .field-grid { grid-template-columns: 1fr; }
